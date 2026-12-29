@@ -15,6 +15,7 @@ cargo run -- examples/vectors.b --run
 cargo run -- examples/switchon.b --run
 ```
 
-## Engineering Documentation
+## Live Site & Engineering Documentation
+- **GitHub Pages**: [https://mr-kumar-abhishek.github.io/bcpl-compiler/](https://mr-kumar-abhishek.github.io/bcpl-compiler/) ([COCOMO USD](https://mr-kumar-abhishek.github.io/bcpl-compiler/cocomo.html) · HTML 1.0–5.0 · WAP 1.1 WML)
 - [Developer Guide](docs/DEVELOPER-GUIDE.md)
 - [SDLC](docs/SDLC.md) · [SRS (IEEE 830)](docs/SRS.md) · [SDD (IEEE 1016)](docs/SDD.md) · [TDD](docs/TDD.md) · [Agile Sprints](docs/AGILE-SPRINTS.md) · [COCOMO II.2000 (USD)](docs/COCOMO-2000-REPORT.md)
