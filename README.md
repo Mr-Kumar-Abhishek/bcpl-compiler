@@ -1,0 +1,20 @@
+# BCPL Compiler (`bcplc`)
+
+A pure-Rust compiler, word-addressed stack VM, and standalone C99 backend for Martin Richards' **1967 BCPL (Basic Combined Programming Language)**, powered by [`micro-parser-combinators-rust`](../mpc-rs) (`mpc-rs`) using `mpc_parse_prefix`, `mpc_trivia`, `mpc_line_comment`, and `mpc_block_comment`.
+
+## Features
+- **Typeless Word Machine**: All values are 64-bit words; `VEC n` allocates contiguous words, `v!i` / `!p` indirection, and `@x` address-of.
+- **Classic BCPL Syntax**: `LET ... AND ...`, `BE`, `VALOF $( ... RESULTIS e $)`, `SWITCHON ... INTO $( CASE k: ... DEFAULT: ... $)`, `TEST ... THEN ... OR`, `FOR i = a TO b [BY s] DO`, `WRITEN`, `WRITES`, `WRITEF` (`%N`, `%S`, `%C`), `NEWLINE`.
+- **Dual Backends**: Word-memory stack VM (`--run`, `--emit-bc`) and C99 transpiler (`--emit-c`).
+
+## Build, Test & Run
+```bash
+cargo test
+cargo run -- examples/factorial.b --run
+cargo run -- examples/vectors.b --run
+cargo run -- examples/switchon.b --run
+```
+
+## Engineering Documentation
+- [Developer Guide](docs/DEVELOPER-GUIDE.md)
+- [SDLC](docs/SDLC.md) · [SRS (IEEE 830)](docs/SRS.md) · [SDD (IEEE 1016)](docs/SDD.md) · [TDD](docs/TDD.md) · [Agile Sprints](docs/AGILE-SPRINTS.md) · [COCOMO II.2000 (USD)](docs/COCOMO-2000-REPORT.md)

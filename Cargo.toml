@@ -1,0 +1,20 @@
+[package]
+name = "bcpl-compiler"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+authors = ["Abhishek Kumar <mr.kumar.abhishek@outlook.in>"]
+license = "MIT"
+description = "Pure-Rust compiler, word-memory VM, and C99 backend for 1967 BCPL powered by mpc-rs"
+readme = "README.md"
+
+[lib]
+name = "bcpl_compiler"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bcplc"
+path = "src/main.rs"
+
+[dependencies]
+micro-parser-combinators-rust = { path = "../mpc-rs" }

@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout bcpl-compiler
+        uses: actions/checkout@v4
+        with:
+          path: bcpl-compiler
+
+      - name: Checkout mpc-rs dependency
+        uses: actions/checkout@v4
+        with:
+          repository: Mr-Kumar-Abhishek/mpc-rs
+          path: mpc-rs
+
+      - name: Run cargo test (VM + cc -std=c99)
+        working-directory: bcpl-compiler
+        run: cargo test --verbose

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+<wml>
+  <card id="main" title="BCPL Compiler">
+    <p><b>BCPL Compiler</b><br/>1967 BCPL in Rust (2,820 SLOC)</p>
+    <p>
+      - mpc-rs trivia + prefix lexer<br/>
+      - VEC, !, @, VALOF, SWITCHON<br/>
+      - Classical USD: $44,480
+    </p>
+    <p>
+      <a href="html1.html">HTML1</a> | <a href="html2.html">HTML2</a> | <a href="html3.html">HTML3</a> | <a href="html4.html">HTML4</a>
+    </p>
+  </card>
+</wml>
