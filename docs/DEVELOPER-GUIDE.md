@@ -40,10 +40,12 @@ bcplc <file.b> [--tokens] [--ast] [--emit-bc] [--emit-c] [--run]
 - `--emit-c`: Emit standalone C99 source (`bcpl_word_t`).
 - `--run`: Execute on the word-memory VM (default if no flag is given).
 
-### Build, Test & Native C99 Check
+### Build, Test, Man Page & Native C99 Check
 ```bash
 cargo test
 cargo doc --no-deps
+cp docs/bcplc.1 /usr/local/share/man/man1/bcplc.1 && chmod 644 /usr/local/share/man/man1/bcplc.1
+man bcplc
 cargo run -- examples/factorial.b --run
 cargo run -- examples/vectors.b --run
 cargo run -- examples/switchon.b --run
